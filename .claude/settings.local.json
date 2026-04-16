@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.jikan.moe)",
+      "WebFetch(domain:docs.api.jikan.moe)",
+      "WebSearch",
+      "Bash(npm install:*)",
+      "WebFetch(domain:1fe84bc728af-stremio-kitsu.baby-beamup.club)",
+      "WebFetch(domain:torrentio.strem.fun)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:gist.github.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:guides.viren070.me)",
+      "Bash(node -e \":*)"
+    ]
+  }
+}

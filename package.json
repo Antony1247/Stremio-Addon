@@ -1,0 +1,12 @@
+{
+  "name": "seasonal-anime-addon",
+  "version": "1.0.0",
+  "description": "Stremio addon showing currently airing anime sorted by Japanese broadcast schedule",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
